@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>jQuery UI Accordion - Default functionality</title>
+    <link
+      rel="stylesheet"
+      href="http://code.jquery.com/ui/1.9.2/themes/base/jquery-ui.css"
+    />
+    <script src="http://code.jquery.com/jquery-1.8.3.js"></script>
+    <script src="http://code.jquery.com/ui/1.9.2/jquery-ui.js"></script>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script>
+      $(function () {
+        $("#accordion").accordion();
+      });
+    </script>
+  </head>
+  <body>
+    <header>
+      <h1 class="title">jquery & responsiveDesign</h1>
+    </header>
+    <div id="accordion">
+      <h3>ランチ</h3>
+      <div>
+        <img src="./assets/lunch.jpg" />
+        <p>レギュラー</p>
+      </div>
+      <h3>カレー</h3>
+      <div>
+        <img src="./assets/curry.jpg" />
+        <p>一番うまい(賛否あり)</p>
+      </div>
+      <h3>唐揚げそば</h3>
+      <div>
+        <img src="./assets/karasoba.jpg" />
+        <ul>
+          <li>唐揚げうどん</li>
+          <li>天ぷらそば</li>
+          <li>天ぷらうどん</li>
+        </ul>
+      </div>
+      <h3>パスタ</h3>
+      <div>
+        <img src="./assets/supa.jpg" width="50%" />
+        <p>食べたことない</p>
+      </div>
+      <h3>ハンバーグ</h3>
+      <div>
+        <img src="./assets/meet.jpg" width="50%" />
+        <p>これはcoco'sです</p>
+      </div>
+    </div>
+  </body>
+</html>

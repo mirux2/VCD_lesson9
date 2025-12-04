@@ -1,0 +1,14 @@
+$breakpoints: (
+  // 480px以上 スマホ
+  "sm": "(min-width: 480px)",
+  // 600px以上 タブレット
+  "md": "(min-width: 600px)",
+  // 960px以上 PC
+  "lg": "(min-width: 1280px)"
+);
+
+@mixin responsive($breakpoint: md) {
+  @media #{map-get($breakpoints, $breakpoint)} {
+    @content;
+  }
+}

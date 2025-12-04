@@ -1,0 +1,45 @@
+@use "_responsive" as *;
+* {
+  padding: 0;
+  margin: 0;
+}
+header {
+  height: 80px;
+  text-align: center;
+  line-height: 80px;
+  margin-bottom: 12px;
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+#accordion {
+  height: 80vh;
+  & > div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+}
+p,
+li {
+  list-style: none;
+  @include responsive(md) {
+    font-size: 32px;
+  }
+  @include responsive(lg) {
+    font-size: 48px;
+  }
+}
+.title {
+  color: white;
+  font-size: 18px;
+  @include responsive(md) {
+    font-size: 24px;
+  }
+  @include responsive(lg) {
+    font-size: 32px;
+  }
+}
+img {
+  object-fit: contain;
+  width: 60%;
+}
